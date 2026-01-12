@@ -1,5 +1,7 @@
 # 💰 Simulador de Planejamento Financeiro e Alocação de Ativos
 
+![Dashboard do Simulador](img/Print%20Simulador%20de%20Investimentos.png)
+
 Este projeto é uma ferramenta avançada desenvolvida no Excel para auxiliar no planejamento financeiro pessoal, desde a análise do salário até a sugestão de uma carteira de investimentos diversificada.
 
 ## 🚀 Funcionalidades Principais
